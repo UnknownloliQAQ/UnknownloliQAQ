@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="120" viewBox="0 0 480 120" role="img" aria-label="今天也要开心哦">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff7fa"/>
+      <stop offset="1" stop-color="#ffe4ec"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="478" height="118" rx="18" fill="url(#bg)" stroke="#ffb3c6" stroke-width="2"/>
+  <g transform="translate(60,62)">
+    <path d="M-24 -18 L-30 -39 L-9 -26 Z" fill="#fff" stroke="#ffb3c6" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M24 -18 L30 -39 L9 -26 Z" fill="#fff" stroke="#ffb3c6" stroke-width="2" stroke-linejoin="round"/>
+    <circle cx="0" cy="0" r="30" fill="#fff" stroke="#ffb3c6" stroke-width="2"/>
+    <circle cx="-10" cy="-3" r="3.4" fill="#6b4a52"/>
+    <circle cx="10" cy="-3" r="3.4" fill="#6b4a52"/>
+    <ellipse cx="-17" cy="8" rx="5.2" ry="3" fill="#ffb3c6" opacity="0.75"/>
+    <ellipse cx="17" cy="8" rx="5.2" ry="3" fill="#ffb3c6" opacity="0.75"/>
+    <path d="M-5 5 Q0 10.5 5 5" fill="none" stroke="#6b4a52" stroke-width="2" stroke-linecap="round"/>
+    <path d="M-30 2 L-40 0 M-30 8 L-41 9" stroke="#ffb3c6" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M30 2 L40 0 M30 8 L41 9" stroke="#ffb3c6" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+  <text x="118" y="55" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="20" fill="#6b4a52">今天也要开心哦～</text>
+  <text x="118" y="82" font-family="'PingFang SC','Microsoft YaHei','Noto Sans SC',sans-serif" font-size="13" fill="#b08a95">一个很小、很软的地方</text>
+  <g fill="#ffb3c6" opacity="0.85">
+    <path d="M410 34 l3.2 7.6 7.6 3.2 -7.6 3.2 -3.2 7.6 -3.2 -7.6 -7.6 -3.2 7.6 -3.2 z"/>
+    <path d="M446 72 l2.4 5.6 5.6 2.4 -5.6 2.4 -2.4 5.6 -2.4 -5.6 -5.6 -2.4 5.6 -2.4 z" opacity="0.7"/>
+    <circle cx="392" cy="86" r="2.6"/>
+    <circle cx="452" cy="38" r="2"/>
+  </g>
+</svg>
